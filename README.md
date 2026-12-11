@@ -6,7 +6,7 @@ A professional, browser-based web port of **GTSX**, built to run directly in a m
 
 GTSX Web Edition brings the game experience to the browser through **WebAssembly (WASM)** and web technologies. It is a real browser-side application — **not a cloud-gaming service**. Gameplay is not delivered as a remotely streamed video session; the browser runs the WebAssembly-powered project locally on the user's device.
 
-The web build is deployed as a working browser experience. Open [playgta6.onl](https://playgta6.onl) in a supported browser to access the project.
+The web build is deployed as a working browser experience. Open [playgta6.lol](https://playgta6.lol) in a supported browser to access the project.
 
 ## Key Points
 
@@ -17,8 +17,8 @@ The web build is deployed as a working browser experience. Open [playgta6.onl](h
 
 ## Project
 
-- **Repository:** [developwithAhsan/playgta6.onl](https://github.com/developwithAhsan/playgta6.onl)
-- **Website:** [playgta6.onl](https://playgta6.onl)
+- **Repository:** [developwithAhsan/playgta6.lol](https://github.com/developwithAhsan/playgta6.lol)
+- **Website:** [playgta6.lol](https://playgta6.lol)
 
 ## Credits
 
